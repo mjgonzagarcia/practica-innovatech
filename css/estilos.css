@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #183153;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.bienvenida {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.bienvenida h2 {
+    margin-bottom: 20px;
+    color: #183153;
+}
+
+.bienvenida p {
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
